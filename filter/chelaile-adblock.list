@@ -1,7 +1,0 @@
-# 车来了去广告 (2026-12-22 抓包生成)
-host-suffix, yg84.com, reject
-host-suffix, adn-plus.com.cn, reject
-host, tencent-ssp.66mobi.com, reject
-host, applus.fancydsp.com, reject
-host, yumao.puata.info, reject
-host, quanyi.yh-jiudian.com, reject
