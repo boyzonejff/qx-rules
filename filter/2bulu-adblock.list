@@ -1,9 +1,0 @@
-# 两步路去广告 (2026-12-23 抓包生成)
-host-suffix, baihemob.com, reject
-host-suffix, qingxuntech.cn, reject
-host, bridgeads.massx.com, reject
-host, r.ibluefrog.com, reject
-host-suffix, zadervice.com, reject
-host, site.u-mob.cn, reject
-host, open.laiyagushi.com, reject
-host, track.yanxinbloom.com, reject
