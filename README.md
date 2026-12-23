@@ -5,11 +5,11 @@
 ## 引用方式
 
 [filter_remote]
-https://raw.githubusercontent.com/boyzonejff/qx-rules/main/filter/chelaile-adblock.list, tag=车来了去广告, force-policy=reject, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/boyzonejff/qx-rules/main/filter/app-adblock.list, tag=App去广告, force-policy=reject, update-interval=86400, opt-parser=false, enabled=true
 
 [rewrite_remote]
-https://raw.githubusercontent.com/boyzonejff/qx-rules/main/rewrite/chelaile-adblock.conf, tag=车来了去广告重写, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/boyzonejff/qx-rules/main/rewrite/app-adblock.conf, tag=App去广告重写, update-interval=86400, opt-parser=false, enabled=true
 
 ## 目录
-- filter/ 分流规则 (.list)
-- rewrite/ 重写规则 (.conf, 含 hostname)
+- filter/app-adblock.list App 去广告合集 (车来了、两步路, 持续添加)
+- rewrite/app-adblock.conf App 去广告重写合集 (含 hostname)
