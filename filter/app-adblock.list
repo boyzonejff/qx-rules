@@ -1,0 +1,17 @@
+# App 去广告合集 (抓包生成, 持续更新)
+# 车来了 (2026-12-22)
+host-suffix, yg84.com, reject
+host-suffix, adn-plus.com.cn, reject
+host, tencent-ssp.66mobi.com, reject
+host, applus.fancydsp.com, reject
+host, yumao.puata.info, reject
+host, quanyi.yh-jiudian.com, reject
+# 两步路 (2026-12-23)
+host-suffix, baihemob.com, reject
+host-suffix, qingxuntech.cn, reject
+host, bridgeads.massx.com, reject
+host, r.ibluefrog.com, reject
+host-suffix, zadervice.com, reject
+host, site.u-mob.cn, reject
+host, open.laiyagushi.com, reject
+host, track.yanxinbloom.com, reject
