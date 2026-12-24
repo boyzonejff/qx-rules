@@ -2,8 +2,8 @@
 # 车来了 (2026-12-22)
 host-suffix, yg84.com, reject
 host-suffix, adn-plus.com.cn, reject
-host, tencent-ssp.66mobi.com, reject
-host, applus.fancydsp.com, reject
+host-suffix, 66mobi.com, reject
+host-suffix, fancydsp.com, reject
 host, yumao.puata.info, reject
 host, quanyi.yh-jiudian.com, reject
 # 两步路 (2026-12-23)
@@ -15,3 +15,10 @@ host-suffix, zadervice.com, reject
 host, site.u-mob.cn, reject
 host, open.laiyagushi.com, reject
 host, track.yanxinbloom.com, reject
+# 两步路补充 (2026-12-24 另一台手机抓包)
+host-suffix, shanghailingye.cn, reject
+host-suffix, gameley.com, reject
+host-suffix, hzzfcm.com, reject
+host-suffix, shunchangzhixing.com, reject
+host-suffix, 1rtb.net, reject
+host-suffix, buluken.com, reject
