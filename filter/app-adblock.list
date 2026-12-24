@@ -22,3 +22,7 @@ host-suffix, hzzfcm.com, reject
 host-suffix, shunchangzhixing.com, reject
 host-suffix, 1rtb.net, reject
 host-suffix, buluken.com, reject
+# 什么值得买 (2026-12-24 抓包)
+host-suffix, roiplusad.com, reject
+host-suffix, adhuanxiao.com, reject
+host, shence-import.smzdm.com, reject
